@@ -45,4 +45,4 @@ cd student-management-shubhcoding
 # Build & run containers
 docker-compose up --build
 
-Last updated: 2026-11-22 20:16 UTC
+Last updated: 2026-11-23 01:30 UTC
